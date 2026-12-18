@@ -31,7 +31,7 @@ export const languageIcons: IconDefinition[] = [
   },
   {
     name: "cplusplus_file",
-    extensions: ["c++", "cc", "cpp", "cxx", "ii"],
+    extensions: ["c++", "cc", "cpp", "cxx", "ii", "cxxm", "cppm", "ixx", "mxx"],
   },
   {
     name: "cplusplus_header_file",
